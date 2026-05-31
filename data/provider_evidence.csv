@@ -1,0 +1,46 @@
+evidence_id,workflow_id,signal_type,signal_volume,severity,insight
+WF001-1,WF001,Provider interview,80,8.7,Provider interview confirms friction in specialty referral routing.
+WF001-2,WF001,Provider service ticket,68,8.7,Provider service ticket confirms friction in specialty referral routing.
+WF001-3,WF001,Workflow observation,55,8.7,Workflow observation confirms friction in specialty referral routing.
+WF001-4,WF001,Quality operations request,53,8.7,Quality operations request confirms friction in specialty referral routing.
+WF001-5,WF001,Data quality signal,46,8.7,Data quality signal confirms friction in specialty referral routing.
+WF002-1,WF002,Provider interview,76,8.5,Provider interview confirms friction in prior authorization status resolution.
+WF002-2,WF002,Provider service ticket,65,8.5,Provider service ticket confirms friction in prior authorization status resolution.
+WF002-3,WF002,Workflow observation,53,8.5,Workflow observation confirms friction in prior authorization status resolution.
+WF002-4,WF002,Quality operations request,51,8.5,Quality operations request confirms friction in prior authorization status resolution.
+WF002-5,WF002,Data quality signal,44,8.5,Data quality signal confirms friction in prior authorization status resolution.
+WF003-1,WF003,Provider interview,77,7.9,Provider interview confirms friction in care gap closure outreach.
+WF003-2,WF003,Provider service ticket,65,7.9,Provider service ticket confirms friction in care gap closure outreach.
+WF003-3,WF003,Workflow observation,53,7.9,Workflow observation confirms friction in care gap closure outreach.
+WF003-4,WF003,Quality operations request,51,7.9,Quality operations request confirms friction in care gap closure outreach.
+WF003-5,WF003,Data quality signal,45,7.9,Data quality signal confirms friction in care gap closure outreach.
+WF004-1,WF004,Provider interview,66,7.3,Provider interview confirms friction in provider portal eligibility lookup.
+WF004-2,WF004,Provider service ticket,56,7.3,Provider service ticket confirms friction in provider portal eligibility lookup.
+WF004-3,WF004,Workflow observation,47,7.3,Workflow observation confirms friction in provider portal eligibility lookup.
+WF004-4,WF004,Quality operations request,45,7.3,Quality operations request confirms friction in provider portal eligibility lookup.
+WF004-5,WF004,Data quality signal,40,7.3,Data quality signal confirms friction in provider portal eligibility lookup.
+WF005-1,WF005,Provider interview,76,7.8,Provider interview confirms friction in post acute transition summary.
+WF005-2,WF005,Provider service ticket,64,7.8,Provider service ticket confirms friction in post acute transition summary.
+WF005-3,WF005,Workflow observation,53,7.8,Workflow observation confirms friction in post acute transition summary.
+WF005-4,WF005,Quality operations request,51,7.8,Quality operations request confirms friction in post acute transition summary.
+WF005-5,WF005,Data quality signal,44,7.8,Data quality signal confirms friction in post acute transition summary.
+WF006-1,WF006,Provider interview,67,7.2,Provider interview confirms friction in risk adjustment document chase.
+WF006-2,WF006,Provider service ticket,57,7.2,Provider service ticket confirms friction in risk adjustment document chase.
+WF006-3,WF006,Workflow observation,47,7.2,Workflow observation confirms friction in risk adjustment document chase.
+WF006-4,WF006,Quality operations request,46,7.2,Quality operations request confirms friction in risk adjustment document chase.
+WF006-5,WF006,Data quality signal,41,7.2,Data quality signal confirms friction in risk adjustment document chase.
+WF007-1,WF007,Provider interview,68,7.4,Provider interview confirms friction in network escalation triage.
+WF007-2,WF007,Provider service ticket,58,7.4,Provider service ticket confirms friction in network escalation triage.
+WF007-3,WF007,Workflow observation,48,7.4,Workflow observation confirms friction in network escalation triage.
+WF007-4,WF007,Quality operations request,47,7.4,Quality operations request confirms friction in network escalation triage.
+WF007-5,WF007,Data quality signal,41,7.4,Data quality signal confirms friction in network escalation triage.
+WF008-1,WF008,Provider interview,72,7.4,Provider interview confirms friction in quality measure attestation.
+WF008-2,WF008,Provider service ticket,61,7.4,Provider service ticket confirms friction in quality measure attestation.
+WF008-3,WF008,Workflow observation,50,7.4,Workflow observation confirms friction in quality measure attestation.
+WF008-4,WF008,Quality operations request,49,7.4,Quality operations request confirms friction in quality measure attestation.
+WF008-5,WF008,Data quality signal,43,7.4,Data quality signal confirms friction in quality measure attestation.
+WF009-1,WF009,Provider interview,70,7.4,Provider interview confirms friction in appointment slot availability triage.
+WF009-2,WF009,Provider service ticket,60,7.4,Provider service ticket confirms friction in appointment slot availability triage.
+WF009-3,WF009,Workflow observation,49,7.4,Workflow observation confirms friction in appointment slot availability triage.
+WF009-4,WF009,Quality operations request,48,7.4,Quality operations request confirms friction in appointment slot availability triage.
+WF009-5,WF009,Data quality signal,42,7.4,Data quality signal confirms friction in appointment slot availability triage.

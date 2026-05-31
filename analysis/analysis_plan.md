@@ -1,6 +1,20 @@
 # Analysis Plan
 
-1. Aggregate daily metrics at provider workflow grain.
-2. Join events and action candidates to find high-risk operating segments.
-3. Rank the queue by risk, quality, and estimated impact.
-4. Convert the top issues into stakeholder-ready recommendations.
+## Objective
+
+Prioritize AI-enabled provider workflow opportunities and translate the top candidate into PRD-ready stories, acceptance criteria, release gates, and measurement requirements.
+
+## Method
+
+1. Score each workflow across access impact, provider burden, quality gap, AI fit, data readiness, stakeholder alignment, regulatory risk, and delivery effort.
+2. Validate the top queue against synthetic provider interviews, service tickets, workflow observations, quality requests, and data quality signals.
+3. Convert the winning candidate into user stories, acceptance criteria, dependencies, and test cases.
+4. Gate release decisions on source data quality, operational readiness, human approval, and measurable provider and member outcomes.
+
+## Outcome Metrics
+
+- Provider call deflection.
+- Referral cycle time.
+- Escalation rate.
+- Access complaint rate.
+- Rework caused by missing or inconsistent source data.

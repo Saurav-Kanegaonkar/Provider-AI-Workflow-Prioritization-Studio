@@ -6,24 +6,104 @@
   <title>Provider AI Workflow Prioritization Studio</title>
   <link rel="stylesheet" href="src/styles.css">
 </head>
-<body class="ai-discovery" style="--accent:#a16207;--bg:#fff7ed">
-  <main class="ai-shell">
-    <header class="ai-hero">
-      <p>AI product discovery studio</p>
-      <h1>Provider AI Workflow Prioritization Studio</h1>
-      <span>Blends interview evidence, community feedback, product telemetry, competitive research, and prompt-test notes into PRD-ready choices.</span>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Product owner portfolio artifact</p>
+        <h1>Provider AI Workflow Prioritization Studio</h1>
+      </div>
+      <div class="status-pill">Synthetic data, PRD-ready workflow</div>
     </header>
-    <section class="prd-grid">
-      <article class="memo"><b>01</b><h2>User Pull</h2><p>Power users want faster ideation, but community threads show low tolerance for black-box creative controls.</p></article>
-      <article class="memo"><b>02</b><h2>Edge Cases</h2><p>Prompt ambiguity, asset ownership, and revision memory are the highest-risk requirements before launch.</p></article>
-      <article class="memo"><b>03</b><h2>Roadmap Bet</h2><p>Ship a narrow feedback loop around saved prompts before expanding into a broader creative workflow suite.</p></article>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Medicare Advantage provider operations</p>
+        <h2>Turn ambiguous provider pain into a ranked AI product pilot.</h2>
+        <p>
+          This studio connects workflow evidence, product scoring, PRD stories, release gates, and measurement plans so provider leadership, network management, value based care, IT, data, AI, and engineering can make the same prioritization decision.
+        </p>
+      </div>
+      <div class="hero-panel" id="summaryPanel"></div>
     </section>
-    <section class="experiment-wall">
-      <h2>Launch Readout</h2>
-      <div><span>Activation lift</span><strong>+20%</strong></div>
-      <div><span>Escalation risk</span><strong>-21%</strong></div>
-      <div><span>Research hours</span><strong>-18</strong></div>
+
+    <nav class="view-tabs" aria-label="Artifact surfaces">
+      <button class="tab-button active" type="button" data-view="cockpit">Priority cockpit</button>
+      <button class="tab-button" type="button" data-view="prd">PRD handoff</button>
+      <button class="tab-button" type="button" data-view="release">Release gates</button>
+    </nav>
+
+    <section class="surface active" id="cockpit" aria-labelledby="cockpitTitle">
+      <div class="surface-header">
+        <div>
+          <p class="eyebrow">Surface 1</p>
+          <h2 id="cockpitTitle">Workflow priority cockpit</h2>
+        </div>
+        <p>Ranks AI-enabled provider workflows by access impact, provider burden, quality gap, AI fit, data readiness, risk, effort, and stakeholder alignment.</p>
+      </div>
+      <div class="cockpit-grid">
+        <div class="panel wide">
+          <div class="panel-heading">
+            <h3>Priority queue</h3>
+            <span>Weighted product score</span>
+          </div>
+          <div id="workflowTable" class="table-wrap"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-heading">
+            <h3>Top opportunity</h3>
+            <span>Build now</span>
+          </div>
+          <div id="topWorkflow"></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-heading">
+          <h3>Evidence mix</h3>
+          <span>Discovery signal volume</span>
+        </div>
+        <div id="evidenceBars" class="bar-list"></div>
+      </div>
+    </section>
+
+    <section class="surface" id="prd" aria-labelledby="prdTitle">
+      <div class="surface-header">
+        <div>
+          <p class="eyebrow">Surface 2</p>
+          <h2 id="prdTitle">PRD and acceptance criteria handoff</h2>
+        </div>
+        <p>Converts the leading workflow into user stories, acceptance criteria, dependencies, and test cases that an agile delivery team can size.</p>
+      </div>
+      <div id="storyCards" class="story-grid"></div>
+    </section>
+
+    <section class="surface" id="release" aria-labelledby="releaseTitle">
+      <div class="surface-header">
+        <div>
+          <p class="eyebrow">Surface 3</p>
+          <h2 id="releaseTitle">Release, governance, and measurement gates</h2>
+        </div>
+        <p>Shows the rollout sequence, owner model, quality gates, and outcome measures needed before expanding an AI-enabled provider workflow.</p>
+      </div>
+      <div class="release-grid">
+        <div class="panel wide">
+          <div class="panel-heading">
+            <h3>Release path</h3>
+            <span>Discovery to scale</span>
+          </div>
+          <div id="releaseTimeline" class="timeline"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-heading">
+            <h3>Data quality gates</h3>
+            <span>Release confidence</span>
+          </div>
+          <div id="qualityChecks" class="quality-list"></div>
+        </div>
+      </div>
     </section>
   </main>
+
+  <script src="src/app.js"></script>
 </body>
 </html>

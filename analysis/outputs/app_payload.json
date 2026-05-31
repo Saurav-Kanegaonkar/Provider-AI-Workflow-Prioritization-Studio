@@ -1,0 +1,655 @@
+{
+  "summary": {
+    "candidate_workflows": 9,
+    "evidence_records": 45,
+    "top_workflow": "Specialty referral routing",
+    "top_priority_score": 74.7,
+    "build_now_count": 3,
+    "watch_or_discover_count": 6,
+    "quality_fail_count": 1
+  },
+  "workflows": [
+    {
+      "workflow_id": "WF001",
+      "workflow_name": "Specialty referral routing",
+      "domain": "Member access",
+      "primary_persona": "Network medical group coordinator",
+      "problem": "Initial specialist visits require too many manual checks across eligibility, network, and referral notes.",
+      "member_access_impact": 94,
+      "provider_burden": 86,
+      "quality_gap": 77,
+      "ai_fit": 84,
+      "data_readiness": 78,
+      "regulatory_risk": 43,
+      "stakeholder_alignment": 91,
+      "delivery_effort": 61,
+      "recommendation": "Pilot referral copilot for cardiology and dermatology request triage.",
+      "priority_score": 74.7,
+      "decision": "Build now"
+    },
+    {
+      "workflow_id": "WF003",
+      "workflow_name": "Care gap closure outreach",
+      "domain": "Quality performance",
+      "primary_persona": "Value based care program manager",
+      "problem": "Care gap outreach lists are not prioritized by provider capacity, member risk, and appointment availability.",
+      "member_access_impact": 82,
+      "provider_burden": 70,
+      "quality_gap": 94,
+      "ai_fit": 78,
+      "data_readiness": 82,
+      "regulatory_risk": 36,
+      "stakeholder_alignment": 88,
+      "delivery_effort": 56,
+      "recommendation": "Create a ranked care gap worklist with reason codes and provider level suppression rules.",
+      "priority_score": 71.8,
+      "decision": "Build now"
+    },
+    {
+      "workflow_id": "WF002",
+      "workflow_name": "Prior authorization status resolution",
+      "domain": "Provider service",
+      "primary_persona": "Provider office staff",
+      "problem": "Provider offices call for authorization status because portal status language does not map to next actions.",
+      "member_access_impact": 88,
+      "provider_burden": 91,
+      "quality_gap": 65,
+      "ai_fit": 81,
+      "data_readiness": 73,
+      "regulatory_risk": 52,
+      "stakeholder_alignment": 87,
+      "delivery_effort": 68,
+      "recommendation": "Ship a status explainer with suggested next action and escalation guardrails.",
+      "priority_score": 70.3,
+      "decision": "Build now"
+    },
+    {
+      "workflow_id": "WF005",
+      "workflow_name": "Post acute transition summary",
+      "domain": "Care coordination",
+      "primary_persona": "Care transition nurse",
+      "problem": "Discharge notes are long, late, and hard to convert into provider follow up tasks.",
+      "member_access_impact": 85,
+      "provider_burden": 68,
+      "quality_gap": 89,
+      "ai_fit": 91,
+      "data_readiness": 61,
+      "regulatory_risk": 64,
+      "stakeholder_alignment": 82,
+      "delivery_effort": 79,
+      "recommendation": "Prototype summarization only after source document timeliness and consent controls are confirmed.",
+      "priority_score": 67.9,
+      "decision": "Discover"
+    },
+    {
+      "workflow_id": "WF004",
+      "workflow_name": "Provider portal eligibility lookup",
+      "domain": "Digital self service",
+      "primary_persona": "Front desk scheduler",
+      "problem": "Eligibility lookup works for simple cases but ambiguous dual eligible and plan transition cases trigger calls.",
+      "member_access_impact": 71,
+      "provider_burden": 83,
+      "quality_gap": 55,
+      "ai_fit": 72,
+      "data_readiness": 86,
+      "regulatory_risk": 38,
+      "stakeholder_alignment": 74,
+      "delivery_effort": 42,
+      "recommendation": "Add eligibility explanation patterns and a self service exception path.",
+      "priority_score": 64.0,
+      "decision": "Discover"
+    },
+    {
+      "workflow_id": "WF009",
+      "workflow_name": "Appointment slot availability triage",
+      "domain": "Access operations",
+      "primary_persona": "Market development lead",
+      "problem": "Provider directory access signals do not reveal where appointment slots are actually constrained.",
+      "member_access_impact": 92,
+      "provider_burden": 63,
+      "quality_gap": 68,
+      "ai_fit": 77,
+      "data_readiness": 57,
+      "regulatory_risk": 49,
+      "stakeholder_alignment": 85,
+      "delivery_effort": 72,
+      "recommendation": "Run discovery on slot inventory feeds and manual callback loops before sizing a product build.",
+      "priority_score": 64.0,
+      "decision": "Discover"
+    },
+    {
+      "workflow_id": "WF007",
+      "workflow_name": "Network escalation triage",
+      "domain": "Network management",
+      "primary_persona": "Network account manager",
+      "problem": "Escalations arrive through email, tickets, and market calls with no shared severity rubric.",
+      "member_access_impact": 79,
+      "provider_burden": 75,
+      "quality_gap": 62,
+      "ai_fit": 74,
+      "data_readiness": 69,
+      "regulatory_risk": 48,
+      "stakeholder_alignment": 84,
+      "delivery_effort": 51,
+      "recommendation": "Introduce an intake classifier and weekly severity review before automating follow up.",
+      "priority_score": 63.9,
+      "decision": "Discover"
+    },
+    {
+      "workflow_id": "WF008",
+      "workflow_name": "Quality measure attestation",
+      "domain": "Stars and quality",
+      "primary_persona": "Quality operations analyst",
+      "problem": "Measure evidence is captured in inconsistent formats across delegated groups and provider portals.",
+      "member_access_impact": 66,
+      "provider_burden": 72,
+      "quality_gap": 92,
+      "ai_fit": 73,
+      "data_readiness": 67,
+      "regulatory_risk": 58,
+      "stakeholder_alignment": 79,
+      "delivery_effort": 66,
+      "recommendation": "Standardize evidence templates and validation checks before any extraction assistant.",
+      "priority_score": 63.5,
+      "decision": "Discover"
+    },
+    {
+      "workflow_id": "WF006",
+      "workflow_name": "Risk adjustment document chase",
+      "domain": "Provider documentation",
+      "primary_persona": "Provider relations specialist",
+      "problem": "Chart request campaigns create provider fatigue because the same offices receive overlapping asks.",
+      "member_access_impact": 52,
+      "provider_burden": 88,
+      "quality_gap": 73,
+      "ai_fit": 69,
+      "data_readiness": 76,
+      "regulatory_risk": 71,
+      "stakeholder_alignment": 66,
+      "delivery_effort": 64,
+      "recommendation": "Consolidate request logic before adding automation to outreach copy or routing.",
+      "priority_score": 58.9,
+      "decision": "Watch"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "WF001-1",
+      "workflow_id": "WF001",
+      "signal_type": "Provider interview",
+      "signal_volume": 80,
+      "severity": 8.7,
+      "insight": "Provider interview confirms friction in specialty referral routing."
+    },
+    {
+      "evidence_id": "WF001-2",
+      "workflow_id": "WF001",
+      "signal_type": "Provider service ticket",
+      "signal_volume": 68,
+      "severity": 8.7,
+      "insight": "Provider service ticket confirms friction in specialty referral routing."
+    },
+    {
+      "evidence_id": "WF001-3",
+      "workflow_id": "WF001",
+      "signal_type": "Workflow observation",
+      "signal_volume": 55,
+      "severity": 8.7,
+      "insight": "Workflow observation confirms friction in specialty referral routing."
+    },
+    {
+      "evidence_id": "WF001-4",
+      "workflow_id": "WF001",
+      "signal_type": "Quality operations request",
+      "signal_volume": 53,
+      "severity": 8.7,
+      "insight": "Quality operations request confirms friction in specialty referral routing."
+    },
+    {
+      "evidence_id": "WF001-5",
+      "workflow_id": "WF001",
+      "signal_type": "Data quality signal",
+      "signal_volume": 46,
+      "severity": 8.7,
+      "insight": "Data quality signal confirms friction in specialty referral routing."
+    },
+    {
+      "evidence_id": "WF002-1",
+      "workflow_id": "WF002",
+      "signal_type": "Provider interview",
+      "signal_volume": 76,
+      "severity": 8.5,
+      "insight": "Provider interview confirms friction in prior authorization status resolution."
+    },
+    {
+      "evidence_id": "WF002-2",
+      "workflow_id": "WF002",
+      "signal_type": "Provider service ticket",
+      "signal_volume": 65,
+      "severity": 8.5,
+      "insight": "Provider service ticket confirms friction in prior authorization status resolution."
+    },
+    {
+      "evidence_id": "WF002-3",
+      "workflow_id": "WF002",
+      "signal_type": "Workflow observation",
+      "signal_volume": 53,
+      "severity": 8.5,
+      "insight": "Workflow observation confirms friction in prior authorization status resolution."
+    },
+    {
+      "evidence_id": "WF002-4",
+      "workflow_id": "WF002",
+      "signal_type": "Quality operations request",
+      "signal_volume": 51,
+      "severity": 8.5,
+      "insight": "Quality operations request confirms friction in prior authorization status resolution."
+    },
+    {
+      "evidence_id": "WF002-5",
+      "workflow_id": "WF002",
+      "signal_type": "Data quality signal",
+      "signal_volume": 44,
+      "severity": 8.5,
+      "insight": "Data quality signal confirms friction in prior authorization status resolution."
+    },
+    {
+      "evidence_id": "WF003-1",
+      "workflow_id": "WF003",
+      "signal_type": "Provider interview",
+      "signal_volume": 77,
+      "severity": 7.9,
+      "insight": "Provider interview confirms friction in care gap closure outreach."
+    },
+    {
+      "evidence_id": "WF003-2",
+      "workflow_id": "WF003",
+      "signal_type": "Provider service ticket",
+      "signal_volume": 65,
+      "severity": 7.9,
+      "insight": "Provider service ticket confirms friction in care gap closure outreach."
+    },
+    {
+      "evidence_id": "WF003-3",
+      "workflow_id": "WF003",
+      "signal_type": "Workflow observation",
+      "signal_volume": 53,
+      "severity": 7.9,
+      "insight": "Workflow observation confirms friction in care gap closure outreach."
+    },
+    {
+      "evidence_id": "WF003-4",
+      "workflow_id": "WF003",
+      "signal_type": "Quality operations request",
+      "signal_volume": 51,
+      "severity": 7.9,
+      "insight": "Quality operations request confirms friction in care gap closure outreach."
+    },
+    {
+      "evidence_id": "WF003-5",
+      "workflow_id": "WF003",
+      "signal_type": "Data quality signal",
+      "signal_volume": 45,
+      "severity": 7.9,
+      "insight": "Data quality signal confirms friction in care gap closure outreach."
+    },
+    {
+      "evidence_id": "WF004-1",
+      "workflow_id": "WF004",
+      "signal_type": "Provider interview",
+      "signal_volume": 66,
+      "severity": 7.3,
+      "insight": "Provider interview confirms friction in provider portal eligibility lookup."
+    },
+    {
+      "evidence_id": "WF004-2",
+      "workflow_id": "WF004",
+      "signal_type": "Provider service ticket",
+      "signal_volume": 56,
+      "severity": 7.3,
+      "insight": "Provider service ticket confirms friction in provider portal eligibility lookup."
+    },
+    {
+      "evidence_id": "WF004-3",
+      "workflow_id": "WF004",
+      "signal_type": "Workflow observation",
+      "signal_volume": 47,
+      "severity": 7.3,
+      "insight": "Workflow observation confirms friction in provider portal eligibility lookup."
+    },
+    {
+      "evidence_id": "WF004-4",
+      "workflow_id": "WF004",
+      "signal_type": "Quality operations request",
+      "signal_volume": 45,
+      "severity": 7.3,
+      "insight": "Quality operations request confirms friction in provider portal eligibility lookup."
+    },
+    {
+      "evidence_id": "WF004-5",
+      "workflow_id": "WF004",
+      "signal_type": "Data quality signal",
+      "signal_volume": 40,
+      "severity": 7.3,
+      "insight": "Data quality signal confirms friction in provider portal eligibility lookup."
+    },
+    {
+      "evidence_id": "WF005-1",
+      "workflow_id": "WF005",
+      "signal_type": "Provider interview",
+      "signal_volume": 76,
+      "severity": 7.8,
+      "insight": "Provider interview confirms friction in post acute transition summary."
+    },
+    {
+      "evidence_id": "WF005-2",
+      "workflow_id": "WF005",
+      "signal_type": "Provider service ticket",
+      "signal_volume": 64,
+      "severity": 7.8,
+      "insight": "Provider service ticket confirms friction in post acute transition summary."
+    },
+    {
+      "evidence_id": "WF005-3",
+      "workflow_id": "WF005",
+      "signal_type": "Workflow observation",
+      "signal_volume": 53,
+      "severity": 7.8,
+      "insight": "Workflow observation confirms friction in post acute transition summary."
+    },
+    {
+      "evidence_id": "WF005-4",
+      "workflow_id": "WF005",
+      "signal_type": "Quality operations request",
+      "signal_volume": 51,
+      "severity": 7.8,
+      "insight": "Quality operations request confirms friction in post acute transition summary."
+    },
+    {
+      "evidence_id": "WF005-5",
+      "workflow_id": "WF005",
+      "signal_type": "Data quality signal",
+      "signal_volume": 44,
+      "severity": 7.8,
+      "insight": "Data quality signal confirms friction in post acute transition summary."
+    },
+    {
+      "evidence_id": "WF006-1",
+      "workflow_id": "WF006",
+      "signal_type": "Provider interview",
+      "signal_volume": 67,
+      "severity": 7.2,
+      "insight": "Provider interview confirms friction in risk adjustment document chase."
+    },
+    {
+      "evidence_id": "WF006-2",
+      "workflow_id": "WF006",
+      "signal_type": "Provider service ticket",
+      "signal_volume": 57,
+      "severity": 7.2,
+      "insight": "Provider service ticket confirms friction in risk adjustment document chase."
+    },
+    {
+      "evidence_id": "WF006-3",
+      "workflow_id": "WF006",
+      "signal_type": "Workflow observation",
+      "signal_volume": 47,
+      "severity": 7.2,
+      "insight": "Workflow observation confirms friction in risk adjustment document chase."
+    },
+    {
+      "evidence_id": "WF006-4",
+      "workflow_id": "WF006",
+      "signal_type": "Quality operations request",
+      "signal_volume": 46,
+      "severity": 7.2,
+      "insight": "Quality operations request confirms friction in risk adjustment document chase."
+    },
+    {
+      "evidence_id": "WF006-5",
+      "workflow_id": "WF006",
+      "signal_type": "Data quality signal",
+      "signal_volume": 41,
+      "severity": 7.2,
+      "insight": "Data quality signal confirms friction in risk adjustment document chase."
+    },
+    {
+      "evidence_id": "WF007-1",
+      "workflow_id": "WF007",
+      "signal_type": "Provider interview",
+      "signal_volume": 68,
+      "severity": 7.4,
+      "insight": "Provider interview confirms friction in network escalation triage."
+    },
+    {
+      "evidence_id": "WF007-2",
+      "workflow_id": "WF007",
+      "signal_type": "Provider service ticket",
+      "signal_volume": 58,
+      "severity": 7.4,
+      "insight": "Provider service ticket confirms friction in network escalation triage."
+    },
+    {
+      "evidence_id": "WF007-3",
+      "workflow_id": "WF007",
+      "signal_type": "Workflow observation",
+      "signal_volume": 48,
+      "severity": 7.4,
+      "insight": "Workflow observation confirms friction in network escalation triage."
+    },
+    {
+      "evidence_id": "WF007-4",
+      "workflow_id": "WF007",
+      "signal_type": "Quality operations request",
+      "signal_volume": 47,
+      "severity": 7.4,
+      "insight": "Quality operations request confirms friction in network escalation triage."
+    },
+    {
+      "evidence_id": "WF007-5",
+      "workflow_id": "WF007",
+      "signal_type": "Data quality signal",
+      "signal_volume": 41,
+      "severity": 7.4,
+      "insight": "Data quality signal confirms friction in network escalation triage."
+    },
+    {
+      "evidence_id": "WF008-1",
+      "workflow_id": "WF008",
+      "signal_type": "Provider interview",
+      "signal_volume": 72,
+      "severity": 7.4,
+      "insight": "Provider interview confirms friction in quality measure attestation."
+    },
+    {
+      "evidence_id": "WF008-2",
+      "workflow_id": "WF008",
+      "signal_type": "Provider service ticket",
+      "signal_volume": 61,
+      "severity": 7.4,
+      "insight": "Provider service ticket confirms friction in quality measure attestation."
+    },
+    {
+      "evidence_id": "WF008-3",
+      "workflow_id": "WF008",
+      "signal_type": "Workflow observation",
+      "signal_volume": 50,
+      "severity": 7.4,
+      "insight": "Workflow observation confirms friction in quality measure attestation."
+    },
+    {
+      "evidence_id": "WF008-4",
+      "workflow_id": "WF008",
+      "signal_type": "Quality operations request",
+      "signal_volume": 49,
+      "severity": 7.4,
+      "insight": "Quality operations request confirms friction in quality measure attestation."
+    },
+    {
+      "evidence_id": "WF008-5",
+      "workflow_id": "WF008",
+      "signal_type": "Data quality signal",
+      "signal_volume": 43,
+      "severity": 7.4,
+      "insight": "Data quality signal confirms friction in quality measure attestation."
+    },
+    {
+      "evidence_id": "WF009-1",
+      "workflow_id": "WF009",
+      "signal_type": "Provider interview",
+      "signal_volume": 70,
+      "severity": 7.4,
+      "insight": "Provider interview confirms friction in appointment slot availability triage."
+    },
+    {
+      "evidence_id": "WF009-2",
+      "workflow_id": "WF009",
+      "signal_type": "Provider service ticket",
+      "signal_volume": 60,
+      "severity": 7.4,
+      "insight": "Provider service ticket confirms friction in appointment slot availability triage."
+    },
+    {
+      "evidence_id": "WF009-3",
+      "workflow_id": "WF009",
+      "signal_type": "Workflow observation",
+      "signal_volume": 49,
+      "severity": 7.4,
+      "insight": "Workflow observation confirms friction in appointment slot availability triage."
+    },
+    {
+      "evidence_id": "WF009-4",
+      "workflow_id": "WF009",
+      "signal_type": "Quality operations request",
+      "signal_volume": 48,
+      "severity": 7.4,
+      "insight": "Quality operations request confirms friction in appointment slot availability triage."
+    },
+    {
+      "evidence_id": "WF009-5",
+      "workflow_id": "WF009",
+      "signal_type": "Data quality signal",
+      "signal_volume": 42,
+      "severity": 7.4,
+      "insight": "Data quality signal confirms friction in appointment slot availability triage."
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "US-101",
+      "epic": "Referral copilot intake",
+      "persona": "Provider office staff",
+      "story": "As provider office staff, I need to see whether a referral can move forward without another call so that I can schedule the member faster.",
+      "acceptance": "Given an eligible member and an in network specialty, the experience shows the next action, required document status, and escalation reason when blocked.",
+      "test_case": "Validate cardiology and dermatology scenarios for eligible, missing document, and out of network combinations.",
+      "dependency": "Eligibility, provider directory, referral note extract",
+      "priority": "Must"
+    },
+    {
+      "story_id": "US-102",
+      "epic": "Referral copilot intake",
+      "persona": "Network management",
+      "story": "As a network manager, I need to see which medical groups generate repeated referral friction so that I can target enablement and contract follow up.",
+      "acceptance": "Given seven days of referral events, the view groups friction by medical group, specialty, blocked reason, and aging band.",
+      "test_case": "Confirm totals reconcile to raw event counts and protected member fields are not exposed.",
+      "dependency": "Referral event feed, group roster, specialty taxonomy",
+      "priority": "Must"
+    },
+    {
+      "story_id": "US-103",
+      "epic": "AI next action explanation",
+      "persona": "Provider relations specialist",
+      "story": "As a provider relations specialist, I need AI suggested explanations to be evidence linked so that I can trust and edit the message before sharing it.",
+      "acceptance": "Every suggested explanation shows source fields, confidence, excluded fields, and a human approval step.",
+      "test_case": "Force low confidence, missing source, and conflicting source scenarios and confirm the assistant withholds the answer.",
+      "dependency": "Governed prompt template, source citation layer, audit log",
+      "priority": "Must"
+    },
+    {
+      "story_id": "US-104",
+      "epic": "Release measurement",
+      "persona": "Product owner",
+      "story": "As a product owner, I need a release measurement pack so that I can prove whether provider calls, cycle time, and member access improved.",
+      "acceptance": "The release view compares pre and post metrics for call deflection, referral cycle time, escalation rate, and exception rework.",
+      "test_case": "Confirm baseline windows, pilot cohorts, and exclusion rules are visible before signoff.",
+      "dependency": "Contact center reason codes, referral timestamps, pilot cohort registry",
+      "priority": "Should"
+    }
+  ],
+  "releases": [
+    {
+      "phase": "Discovery sprint",
+      "weeks": "1 to 2",
+      "goal": "Validate referral pain, source system coverage, and no automation zones.",
+      "exit_criteria": "Eight provider interviews, source map signed, risk controls reviewed.",
+      "owner": "Product owner",
+      "status": "Ready"
+    },
+    {
+      "phase": "Pilot build",
+      "weeks": "3 to 6",
+      "goal": "Build next action logic, PRD stories, and measurement events for two specialties.",
+      "exit_criteria": "Acceptance tests passed, support runbook drafted, training preview approved.",
+      "owner": "IT delivery lead",
+      "status": "Needs data contract"
+    },
+    {
+      "phase": "Market pilot",
+      "weeks": "7 to 10",
+      "goal": "Run with selected groups and compare baseline to pilot outcomes.",
+      "exit_criteria": "Call deflection above 12 percent and no increase in access complaints.",
+      "owner": "Network management",
+      "status": "Sequenced"
+    },
+    {
+      "phase": "Scaled rollout",
+      "weeks": "11 to 14",
+      "goal": "Expand to additional specialties with governance review and stakeholder comms.",
+      "exit_criteria": "Quality, compliance, provider leadership, and service teams sign launch checklist.",
+      "owner": "Provider leadership",
+      "status": "Guardrailed"
+    }
+  ],
+  "qualityChecks": [
+    {
+      "check_id": "Q001",
+      "check_name": "Referral timestamps complete",
+      "source": "Referral feed",
+      "pass_rate": 96.4,
+      "status": "Pass",
+      "decision_use": "Cycle time can be measured for pilot specialties."
+    },
+    {
+      "check_id": "Q002",
+      "check_name": "Provider directory specialty aligned",
+      "source": "Provider directory",
+      "pass_rate": 88.2,
+      "status": "Watch",
+      "decision_use": "Directory taxonomy needs normalization before scale."
+    },
+    {
+      "check_id": "Q003",
+      "check_name": "Eligibility reason code present",
+      "source": "Eligibility service",
+      "pass_rate": 91.7,
+      "status": "Watch",
+      "decision_use": "Dual eligible exceptions need manual review."
+    },
+    {
+      "check_id": "Q004",
+      "check_name": "Call reason code usable",
+      "source": "Contact center",
+      "pass_rate": 83.5,
+      "status": "Fail",
+      "decision_use": "Provider service calls need reason code cleanup before ROI readout."
+    },
+    {
+      "check_id": "Q005",
+      "check_name": "AI prompt source citation present",
+      "source": "Prototype prompt log",
+      "pass_rate": 99.1,
+      "status": "Pass",
+      "decision_use": "Every generated next action must show source fields."
+    }
+  ]
+}

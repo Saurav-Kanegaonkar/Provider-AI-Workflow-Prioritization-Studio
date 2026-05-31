@@ -1,17 +1,29 @@
--- Priority queue foundation
-select
-  entity_id,
-  avg(risk_score) as avg_risk_score,
-  avg(quality_score) as avg_quality_score,
-  sum(value_pool) as value_pool
-from daily_metrics
-group by 1
-order by avg_risk_score desc;
+-- SQL checks mirror the synthetic CSV outputs in this public portfolio artifact.
 
--- Action readiness
+-- Highest priority workflow candidates
 select
-  action_type,
-  avg(expected_lift_pct) as expected_lift,
-  avg(effort_hours) as effort_hours
-from recommended_actions
-group by 1;
+  workflow_id,
+  workflow_name,
+  priority_score,
+  decision
+from workflow_priority_queue
+order by priority_score desc;
+
+-- Data quality gates that block release confidence
+select
+  check_id,
+  check_name,
+  source,
+  pass_rate,
+  status
+from data_quality_queue
+where status <> 'Pass';
+
+-- PRD stories with dependencies
+select
+  story_id,
+  epic,
+  priority,
+  dependency
+from prd_story_map
+where priority in ('Must', 'Should');

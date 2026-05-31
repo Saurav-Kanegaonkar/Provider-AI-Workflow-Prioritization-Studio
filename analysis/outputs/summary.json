@@ -1,0 +1,9 @@
+{
+  "candidate_workflows": 9,
+  "evidence_records": 45,
+  "top_workflow": "Specialty referral routing",
+  "top_priority_score": 74.7,
+  "build_now_count": 3,
+  "watch_or_discover_count": 6,
+  "quality_fail_count": 1
+}

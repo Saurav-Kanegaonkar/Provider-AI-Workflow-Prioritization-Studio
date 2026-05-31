@@ -1,0 +1,5 @@
+phase,weeks,goal,exit_criteria,owner,status
+Discovery sprint,1 to 2,"Validate referral pain, source system coverage, and no automation zones.","Eight provider interviews, source map signed, risk controls reviewed.",Product owner,Ready
+Pilot build,3 to 6,"Build next action logic, PRD stories, and measurement events for two specialties.","Acceptance tests passed, support runbook drafted, training preview approved.",IT delivery lead,Needs data contract
+Market pilot,7 to 10,Run with selected groups and compare baseline to pilot outcomes.,Call deflection above 12 percent and no increase in access complaints.,Network management,Sequenced
+Scaled rollout,11 to 14,Expand to additional specialties with governance review and stakeholder comms.,"Quality, compliance, provider leadership, and service teams sign launch checklist.",Provider leadership,Guardrailed

@@ -1,0 +1,6 @@
+check_id,check_name,source,pass_rate,status,decision_use
+Q001,Referral timestamps complete,Referral feed,96.4,Pass,Cycle time can be measured for pilot specialties.
+Q002,Provider directory specialty aligned,Provider directory,88.2,Watch,Directory taxonomy needs normalization before scale.
+Q003,Eligibility reason code present,Eligibility service,91.7,Watch,Dual eligible exceptions need manual review.
+Q004,Call reason code usable,Contact center,83.5,Fail,Provider service calls need reason code cleanup before ROI readout.
+Q005,AI prompt source citation present,Prototype prompt log,99.1,Pass,Every generated next action must show source fields.
